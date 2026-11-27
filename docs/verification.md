@@ -1,5 +1,7 @@
 # Execution and verification
 
+**Historical release record.** The later independent engineering audit and its exact revision/results are in [AUDIT_REPORT.md](../AUDIT_REPORT.md) and [ACTUAL_RESULTS.md](ACTUAL_RESULTS.md). Do not substitute these earlier counts or CI SHAs for acceptance of later code.
+
 ## Current local acceptance checkpoint
 
 Verified on Windows 11 using the project Python 3.11 virtual environment, Docker Desktop, PostgreSQL 17, and Chromium. Baseline unavailable: this was a new repository. The implementation was built incrementally; `artifacts/verification.json` retains actual RED/GREEN commands and historical failed attempts as well as passing commands. Old failures are not represented as current passes.

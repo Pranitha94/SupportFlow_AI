@@ -1,5 +1,9 @@
 # SupportFlow AI
 
+## Latest engineering audit
+
+See [AUDIT_REPORT.md](AUDIT_REPORT.md) for the current findings and dispositions, [actual audit results](docs/ACTUAL_RESULTS.md), [verified features](docs/VERIFIED_FEATURES.md), and [known limitations](docs/KNOWN_LIMITATIONS.md). Learning material: [32 answered interview questions](docs/INTERVIEW_QUESTIONS.md), [two-minute demonstration](docs/DEMO_2_MINUTES.md), and [beginner component guide](docs/BEGINNER_GUIDE.md). Earlier release/CI checkpoints below remain historical evidence, not automatic verification of later changes.
+
 > **Verification:** Local acceptance and independent source review passed. This is a portfolio demo, not production certification. See the verification record for exact results and remote CI status.
 
 A local-first portfolio support workspace: customers open conversations; staff manage ownership and status, review category suggestions, retrieve knowledge, and explicitly approve reply drafts. Administrators manage knowledge articles, roles, and audit visibility.
@@ -19,7 +23,7 @@ A local-first portfolio support workspace: customers open conversations; staff m
 
 ## Quick start: Docker (recommended)
 
-Run commands from the repository root with Docker Desktop/Engine running and Compose v2 supporting `--wait`. No host Python, Node, API key or GPU is needed for the default demo.
+Clone first with `git clone https://github.com/Pranitha94/SupportFlow_AI.git`, then `cd SupportFlow_AI`. Run the following commands from that repository root with Docker Desktop/Engine running and Compose v2 supporting `--wait`. No host Python, Node, API key or GPU is needed for the default demo.
 
 ```sh
 docker compose up --build -d --wait --wait-timeout 180
@@ -74,7 +78,7 @@ Copy-Item .env.example .env
 docker compose up -d db --wait
 .\.venv\Scripts\python.exe -m alembic upgrade head
 .\.venv\Scripts\python.exe -m backend.seed
-.\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8010 --reload --no-proxy-headers
+.\.venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8010 --reload --no-proxy-headers --no-access-log
 ```
 
 In a second PowerShell terminal at the root:
@@ -96,7 +100,7 @@ cp .env.example .env
 docker compose up -d db --wait
 .venv/bin/python -m alembic upgrade head
 .venv/bin/python -m backend.seed
-.venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8010 --reload --no-proxy-headers
+.venv/bin/python -m uvicorn backend.main:app --host 127.0.0.1 --port 8010 --reload --no-proxy-headers --no-access-log
 ```
 
 In another terminal:
@@ -124,7 +128,7 @@ $env:DEMO_MODE='true'
 $env:DATABASE_URL='sqlite:///./supportflow.db'
 ```
 
-SQLite is a convenience, not proof of PostgreSQL locking behavior. PostgreSQL-specific concurrency tests skip on SQLite. SQLite foreign-key enforcement is not explicitly enabled by the application. Never use `test.db` as your app database: the test fixture destroys its tables.
+SQLite is a convenience, not proof of PostgreSQL locking behavior. PostgreSQL-specific concurrency tests skip on SQLite. SQLite foreign keys are enabled on every application connection and covered by an orphan-record regression. Never use `test.db` as your app database: the test fixture destroys its tables.
 
 ## Configuration
 

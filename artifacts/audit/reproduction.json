@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-11-27T13:32:35.147349+00:00",
+  "tested_commit": "6eb8ca7f98ef0db7073f65906531a0a8303744dc",
+  "clone_process": "Cloned GitHub baseline d28e7d8, then fetched and checked out the exact locally reviewed audit commit because the configured Git credential helper hung during push",
+  "clean_worktree_before_execution": true,
+  "compose_project": "supportflow-audit",
+  "configuration": "Unmodified committed compose.yaml; only -p project name isolates the new volume/network; original stack was stopped without deleting its volume",
+  "fresh_volume": "supportflow-audit_pgdata did not exist before startup; Compose created it",
+  "migration_before_seed": "002",
+  "before_seed": {
+    "users": 0,
+    "tickets": 0
+  },
+  "after_two_seed_runs": {
+    "users": 4,
+    "tickets": 16,
+    "articles": 4
+  },
+  "compose_build_start": "passed; all 3 services healthy",
+  "browser_journeys": {
+    "standard": 4,
+    "ticket_identity": 1,
+    "mocked_api": false
+  },
+  "fresh_test_database": "supportflow_audit_test",
+  "migration_upgrade_seed_twice_downgrade_upgrade": "passed in Linux backend container",
+  "postgresql_tests": {
+    "passed": 38,
+    "skipped": 0
+  },
+  "screenshots": [
+    "artifacts/audit/screenshots/administration.png",
+    "artifacts/audit/screenshots/agent-ai-review.png",
+    "artifacts/audit/screenshots/customer-ticket.png",
+    "artifacts/audit/screenshots/dashboard.png",
+    "artifacts/audit/screenshots/inbox.png",
+    "artifacts/audit/screenshots/knowledge.png",
+    "artifacts/audit/screenshots/mobile-knowledge.png"
+  ],
+  "toolchain_boundary": "Containers installed the committed Python/npm locks; host Playwright/pytest drivers reused the selected Python 3.11 project virtualenv",
+  "publication_boundary": "Current audit remote push and CI not verified; historical a8283e1 CI is not reused as audit CI"
+}

@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-27T13:31:23.037628+00:00",
+  "status": 200,
+  "request_id_correlated": true,
+  "synthetic_query_absent_from_service_logs": true,
+  "health": {
+    "status": "ok",
+    "database": "postgresql"
+  },
+  "scope": "Actual fresh-clone nginx/backend normal authenticated GET; not all infrastructure error paths"
+}

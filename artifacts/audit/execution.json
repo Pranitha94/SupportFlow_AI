@@ -1,0 +1,395 @@
+{
+  "baseline_commit": "d28e7d8b8cd66086e134dbc5c8c10432191a70c4",
+  "runs": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T03:06:28.153837+00:00",
+      "duration_seconds": 72.594,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-1.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {
+        "TEST_DATABASE_URL": "postgresql+psycopg://supportflow:local_only@127.0.0.1:5433/supportflow_acceptance_test"
+      },
+      "started_at": "2026-11-27T03:07:40.913237+00:00",
+      "duration_seconds": 34.906,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-2.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_audit_regressions.py",
+        "-q",
+        "--tb=short"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:02:38.945163+00:00",
+      "duration_seconds": 2.609,
+      "return_code": 1,
+      "log": "artifacts/logs/audit/run-3.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_audit_regressions.py",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:03:19.022393+00:00",
+      "duration_seconds": 1.531,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-4.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_audit_regressions.py::test_failed_requests_return_safe_errors_and_emit_content_free_logs",
+        "-q",
+        "--tb=short"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:04:40.817232+00:00",
+      "duration_seconds": 22.859,
+      "return_code": 1,
+      "log": "artifacts/logs/audit/run-5.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_audit_regressions.py",
+        "-q",
+        "--tb=short"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:05:55.045017+00:00",
+      "duration_seconds": 3.453,
+      "return_code": 1,
+      "log": "artifacts/logs/audit/run-6.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "e2e/audit_regressions.py"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:07:08.530961+00:00",
+      "duration_seconds": 25.047,
+      "return_code": 1,
+      "log": "artifacts/logs/audit/run-7.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:08:35.466605+00:00",
+      "duration_seconds": 21.0,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-8.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {
+        "TEST_DATABASE_URL": "postgresql+psycopg://supportflow:local_only@127.0.0.1:5433/supportflow_acceptance_test"
+      },
+      "started_at": "2026-11-27T13:08:56.615616+00:00",
+      "duration_seconds": 25.359,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-9.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:09:22.120755+00:00",
+      "duration_seconds": 25.86,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-10.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_audit_regressions.py",
+        "-q",
+        "--tb=short"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:11:11.130972+00:00",
+      "duration_seconds": 5.625,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-11.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-c",
+        "import json,pathlib;from backend import ml;ml.MODEL_PATH=pathlib.Path('artifacts/logs/audit/retrained.joblib');ml.METRICS_PATH=pathlib.Path('artifacts/audit/model_evaluation.json');r=ml.train();assert not set(r['train_groups']) & set(r['test_groups']);print(json.dumps({k:r[k] for k in ('accuracy','macro_f1','train_size','test_size','confusion_matrix','labels','evaluation')},indent=2))"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:13:18.982098+00:00",
+      "duration_seconds": 1.375,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-12.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:13:20.530049+00:00",
+      "duration_seconds": 1.187,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-13.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:19:47.727756+00:00",
+      "duration_seconds": 21.64,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-14.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {
+        "TEST_DATABASE_URL": "postgresql+psycopg://supportflow:local_only@127.0.0.1:5433/supportflow_acceptance_test"
+      },
+      "started_at": "2026-11-27T13:20:09.531260+00:00",
+      "duration_seconds": 26.828,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-15.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "--prefix",
+        "frontend",
+        "run",
+        "build"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:20:36.500657+00:00",
+      "duration_seconds": 16.047,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-16.log"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "-p",
+        "supportflow-audit",
+        "up",
+        "--build",
+        "-d",
+        "--wait",
+        "--wait-timeout",
+        "180"
+      ],
+      "cwd": "D:/Hermes/Pranitha_projects/SupportFlow_AI/artifacts/logs/audit/clean-clone",
+      "environment": {},
+      "started_at": "2026-11-27T13:27:00.914106+00:00",
+      "duration_seconds": 101.765,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-17.log"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "-p",
+        "supportflow-audit",
+        "exec",
+        "-T",
+        "backend",
+        "python",
+        "-m",
+        "backend.seed"
+      ],
+      "cwd": "D:/Hermes/Pranitha_projects/SupportFlow_AI/artifacts/logs/audit/clean-clone",
+      "environment": {},
+      "started_at": "2026-11-27T13:29:16.622102+00:00",
+      "duration_seconds": 1.875,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-18.log"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "-p",
+        "supportflow-audit",
+        "exec",
+        "-T",
+        "backend",
+        "python",
+        "-m",
+        "backend.seed"
+      ],
+      "cwd": "D:/Hermes/Pranitha_projects/SupportFlow_AI/artifacts/logs/audit/clean-clone",
+      "environment": {},
+      "started_at": "2026-11-27T13:29:18.628456+00:00",
+      "duration_seconds": 1.032,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-19.log"
+    },
+    {
+      "command": [
+        "D:/Hermes/Pranitha_projects/SupportFlow_AI/.venv/Scripts/python.exe",
+        "e2e/journey.py"
+      ],
+      "cwd": "D:/Hermes/Pranitha_projects/SupportFlow_AI/artifacts/logs/audit/clean-clone",
+      "environment": {},
+      "started_at": "2026-11-27T13:29:34.440146+00:00",
+      "duration_seconds": 8.141,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-20.log"
+    },
+    {
+      "command": [
+        "D:/Hermes/Pranitha_projects/SupportFlow_AI/.venv/Scripts/python.exe",
+        "e2e/audit_regressions.py"
+      ],
+      "cwd": "D:/Hermes/Pranitha_projects/SupportFlow_AI/artifacts/logs/audit/clean-clone",
+      "environment": {},
+      "started_at": "2026-11-27T13:29:42.716060+00:00",
+      "duration_seconds": 2.922,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-21.log"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "-p",
+        "supportflow-audit",
+        "exec",
+        "-T",
+        "-e",
+        "DATABASE_URL=postgresql+psycopg://supportflow:local_only@db:5432/supportflow_audit_test",
+        "backend",
+        "sh",
+        "-c",
+        "python -m alembic upgrade head && python -m backend.seed && python -m backend.seed && python -m alembic downgrade base && python -m alembic upgrade head"
+      ],
+      "cwd": "D:/Hermes/Pranitha_projects/SupportFlow_AI/artifacts/logs/audit/clean-clone",
+      "environment": {},
+      "started_at": "2026-11-27T13:30:15.011539+00:00",
+      "duration_seconds": 4.688,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-22.log"
+    },
+    {
+      "command": [
+        "D:/Hermes/Pranitha_projects/SupportFlow_AI/.venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {
+        "TEST_DATABASE_URL": "postgresql+psycopg://supportflow:local_only@127.0.0.1:5433/supportflow_audit_test"
+      },
+      "started_at": "2026-11-27T13:30:19.850968+00:00",
+      "duration_seconds": 29.969,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-23.log"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "C:/Users/prani/AppData/Local/hermes/cache/scratch/supportflow_audit_log_probe.py"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:31:22.156036+00:00",
+      "duration_seconds": 0.906,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-24.log"
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "up",
+        "--build",
+        "-d",
+        "--wait",
+        "--wait-timeout",
+        "180"
+      ],
+      "cwd": "D:\\Hermes\\Pranitha_projects\\SupportFlow_AI",
+      "environment": {},
+      "started_at": "2026-11-27T13:32:55.753528+00:00",
+      "duration_seconds": 102.344,
+      "return_code": 0,
+      "log": "artifacts/logs/audit/run-25.log"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "accuracy": 0.9375,
+  "macro_f1": 0.9365079365079365,
+  "per_class": {
+    "account": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "billing": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "general": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "technical": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "accuracy": 0.9375,
+    "macro avg": {
+      "precision": 0.95,
+      "recall": 0.9375,
+      "f1-score": 0.9365079365079365,
+      "support": 16.0
+    },
+    "weighted avg": {
+      "precision": 0.95,
+      "recall": 0.9375,
+      "f1-score": 0.9365079365079365,
+      "support": 16.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      3
+    ]
+  ],
+  "labels": [
+    "account",
+    "billing",
+    "general",
+    "technical"
+  ],
+  "train_size": 48,
+  "test_size": 16,
+  "train_groups": [
+    "billing-01",
+    "billing-02",
+    "billing-03",
+    "billing-04",
+    "billing-06",
+    "billing-07",
+    "billing-08",
+    "billing-10",
+    "billing-11",
+    "billing-12",
+    "billing-14",
+    "billing-15",
+    "account-01",
+    "account-02",
+    "account-03",
+    "account-05",
+    "account-06",
+    "account-07",
+    "account-09",
+    "account-10",
+    "account-11",
+    "account-13",
+    "account-14",
+    "account-15",
+    "technical-01",
+    "technical-02",
+    "technical-03",
+    "technical-04",
+    "technical-06",
+    "technical-07",
+    "technical-08",
+    "technical-10",
+    "technical-11",
+    "technical-12",
+    "technical-13",
+    "technical-14",
+    "general-01",
+    "general-02",
+    "general-03",
+    "general-04",
+    "general-05",
+    "general-07",
+    "general-08",
+    "general-09",
+    "general-11",
+    "general-13",
+    "general-14",
+    "general-15"
+  ],
+  "test_groups": [
+    "billing-00",
+    "billing-05",
+    "billing-09",
+    "billing-13",
+    "account-00",
+    "account-04",
+    "account-08",
+    "account-12",
+    "technical-00",
+    "technical-05",
+    "technical-09",
+    "technical-15",
+    "general-00",
+    "general-06",
+    "general-10",
+    "general-12"
+  ],
+  "random_seed": 42,
+  "review_threshold": 0.65,
+  "evaluation": "Group-disjoint holdout; small synthetic data only. Not production accuracy.",
+  "provenance": "Hand-authored fictional support scenarios for this demo. No customer data, no scraped material. Each scenario is an independent group; no template substitutions or train/test variants. Small synthetic evaluation is not a real-world benchmark."
+}

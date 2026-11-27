@@ -1,0 +1,1389 @@
+{
+  "checked_at": "2026-11-27T12:57:44.886964+00:00",
+  "python": [
+    {
+      "package": "alembic",
+      "version": "1.15.2",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "annotated-types",
+      "version": "0.8.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "anyio",
+      "version": "4.16.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "argon2-cffi",
+      "version": "23.1.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "argon2-cffi-bindings",
+      "version": "26.2.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "certifi",
+      "version": "2026.11.20",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "cffi",
+      "version": "2.1.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "click",
+      "version": "8.5.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "colorama",
+      "version": "0.4.6",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "fastapi",
+      "version": "0.115.12",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "greenlet",
+      "version": "3.5.6",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "h11",
+      "version": "0.16.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "httpcore",
+      "version": "1.0.9",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "httpx",
+      "version": "0.28.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "idna",
+      "version": "3.20",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "iniconfig",
+      "version": "2.3.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "joblib",
+      "version": "1.4.2",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "Mako",
+      "version": "1.4.3",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "MarkupSafe",
+      "version": "3.0.4",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "numpy",
+      "version": "2.2.5",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "packaging",
+      "version": "26.4",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "playwright",
+      "version": "1.51.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pluggy",
+      "version": "1.7.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "psycopg",
+      "version": "3.2.6",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.2.6",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pwdlib",
+      "version": "0.2.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pycparser",
+      "version": "3.12",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pydantic",
+      "version": "2.14.4",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pydantic-settings",
+      "version": "2.9.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pydantic_core",
+      "version": "2.50.5",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pyee",
+      "version": "12.1.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "PyJWT",
+      "version": "2.10.1",
+      "vulnerabilities": [
+        {
+          "id": "GHSA-752w-5fwx-jx9f",
+          "aliases": [
+            "CVE-2026-32597",
+            "PYSEC-2026-120"
+          ],
+          "fixed_in": [
+            "2.12.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-752w-5fwx-jx9f",
+          "summary_excerpt": "## Summary\n\nPyJWT does not validate the `crit` (Critical) Header Parameter defined in\nRFC 7515 \u00a74.1.11. When a JWS token contains a `crit` array listing\nextensions that PyJWT does not understand, the library accepts the token\ninstead of rejecting it. This violates the **MUST** requirement in the RFC"
+        },
+        {
+          "id": "PYSEC-2026-120",
+          "aliases": [
+            "CVE-2026-32597",
+            "GHSA-752w-5fwx-jx9f"
+          ],
+          "fixed_in": [
+            "2.12.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-120",
+          "summary_excerpt": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.12.0, PyJWT does not validate the crit (Critical) Header Parameter defined in RFC 7515 \u00a74.1.11. When a JWS token contains a crit array listing extensions that PyJWT does not understand, the library accepts the token instead of rejecting "
+        },
+        {
+          "id": "PYSEC-2025-183",
+          "aliases": [
+            "CVE-2025-45768"
+          ],
+          "fixed_in": [],
+          "link": "https://osv.dev/vulnerability/PYSEC-2025-183",
+          "summary_excerpt": "pyjwt v2.10.1 was discovered to contain weak encryption. NOTE: this is disputed by the Supplier because the key length is chosen by the application that uses the library (admittedly, library users may benefit from a minimum value and a mechanism for opting in to strict enforcement)."
+        },
+        {
+          "id": "PYSEC-2026-179",
+          "aliases": [
+            "CVE-2026-48526",
+            "GHSA-xgmm-8j9v-c9wx"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-179",
+          "summary_excerpt": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, when the verifier is decoding JSON Web Tokens, while supporting both asymmetric and HMAC algorithms, the library does not validate use of JSON Web Keys in HMAC algorithm, allowing attacker to use the issuer public key as the secret"
+        },
+        {
+          "id": "PYSEC-2026-175",
+          "aliases": [
+            "CVE-2026-48522",
+            "GHSA-993g-76c3-p5m4"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-175",
+          "summary_excerpt": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient passes its uri argument directly to urllib.request.urlopen() which uses Python stdlib's default OpenerDirector registering HTTPHandler, HTTPSHandler, FTPHandler, FileHandler, and DataHandler. There is currently no docum"
+        },
+        {
+          "id": "PYSEC-2026-177",
+          "aliases": [
+            "CVE-2026-48524",
+            "GHSA-fhv5-28vv-h8m8"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-177",
+          "summary_excerpt": "PyJWT is a JSON Web Token implementation in Python. Prior to 2.13.0, PyJWKClient.get_signing_key() forces a fresh HTTP request to the JWKS endpoint for every JWT with an unknown kid value, with no rate limiting. Since kid comes from the unverified token header, an attacker can trigger unlimited outb"
+        },
+        {
+          "id": "PYSEC-2026-178",
+          "aliases": [
+            "CVE-2026-48525",
+            "GHSA-w7vc-732c-9m39"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-178",
+          "summary_excerpt": "PyJWT is a JSON Web Token implementation in Python. From 2.8.0 to 2.12.1, when verifying detached JWS tokens using the unencoded-payload option (\"b64\": false, RFC 7797), PyJWT performs Base64URL decoding of the compact-serialization payload segment before enforcing the detached-payload rules. For b6"
+        },
+        {
+          "id": "PYSEC-2026-176",
+          "aliases": [
+            "CVE-2026-48523",
+            "GHSA-jq35-7prp-9v3f"
+          ],
+          "fixed_in": [
+            "2.12.1"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-176",
+          "summary_excerpt": "PyJWT is a JSON Web Token implementation in Python. From 2.9.0 to 2.12.1, there is a verifier-side algorithm allow-list bypass when jwt.decode() or jwt.decode_complete() are called with a PyJWK key. The token header alg is checked against the caller-supplied algorithms allow-list, but signature veri"
+        },
+        {
+          "id": "GHSA-fhv5-28vv-h8m8",
+          "aliases": [
+            "CVE-2026-48524",
+            "PYSEC-2026-177"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-fhv5-28vv-h8m8",
+          "summary_excerpt": "> [!NOTE]\n>  The vulnerability surfaces only when a JWKS fetch fails; an attacker can attempt to provoke that with sustained unknown-kid traffic, but the outcome depends on upstream JWKS-endpoint behavior (rate limiting, transient errors) which is beyond the attacker's control. Impact is reduced aut"
+        },
+        {
+          "id": "GHSA-xgmm-8j9v-c9wx",
+          "aliases": [
+            "CVE-2026-48526",
+            "PYSEC-2026-179"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-xgmm-8j9v-c9wx",
+          "summary_excerpt": "> [!NOTE]\n> Exploitation requires a verifier configured with both symmetric and asymmetric algorithms in `algorithms=[\u2026]` and a raw-JSON JWK as the `key=` argument, both contrary to documented usage, hence the High attack-complexity rating.\n\n### Summary\nWhen the verifier is decoding JSON Web Tokens,"
+        },
+        {
+          "id": "GHSA-jq35-7prp-9v3f",
+          "aliases": [
+            "CVE-2026-48523",
+            "PYSEC-2026-176"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-jq35-7prp-9v3f",
+          "summary_excerpt": "> [!NOTE]\n> Scored assuming a deployment where algorithm policy functions as an authentication/authorization boundary. In deployments where the algorithm policy enforces crypto agility only, the practical confidentiality impact is lower and the issue is closer to an integrity-of-policy-enforcement b"
+        },
+        {
+          "id": "GHSA-w7vc-732c-9m39",
+          "aliases": [
+            "CVE-2026-48525",
+            "PYSEC-2026-178"
+          ],
+          "fixed_in": [
+            "2.13.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-w7vc-732c-9m39",
+          "summary_excerpt": "> [!NOTE]\n> Practical impact depends on whether request body-size limits are enforced upstream (proxy/web-server/framework). Deployments with typical body-size caps (\u22642 MB) bound the amplifier significantly; deployments accepting larger token inputs are more exposed.\n\nWhen verifying detached JWS tok"
+        },
+        {
+          "id": "GHSA-w6j9-cwv2-h6wq",
+          "aliases": [
+            "CVE-2026-102274"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-w6j9-cwv2-h6wq",
+          "summary_excerpt": "## Summary\n\nA malformed RSA JWK inside a JWK Set aborts parsing of the entire set instead of being skipped, because `RSAAlgorithm.from_jwk` can raise a plain `ValueError` that isn't caught by `PyJWKSet`'s per-key error-skipping logic.\n\n## Affected component / version\n\n- Package: `PyJWT` (PyPI, ecosy"
+        },
+        {
+          "id": "GHSA-2gx3-rcp4-g85q",
+          "aliases": [
+            "CVE-2026-101917"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-2gx3-rcp4-g85q",
+          "summary_excerpt": "Summary\nCVE-2026-48524 (GHSA-fhv5-28vv-h8m8, \"PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values (DoS)\") was fixed in 2.13.0 by stopping fetch_data() from clearing the cache on a fetch error. That closed one amplification path but did not add the mitigation the advisory'"
+        },
+        {
+          "id": "GHSA-hxm8-2xgr-2p9m",
+          "aliases": [
+            "CVE-2026-102269"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-hxm8-2xgr-2p9m",
+          "summary_excerpt": "## Summary\n\nPyJWT 2.13.0 accepts compact JWS signature segments containing characters that\nare not in the Base64URL alphabet. Appending `!!!!` to a valid signature does\nnot change the decoded signature bytes or authenticated claims, but it changes\nthe serialized token and its SHA-256 hash. An applic"
+        },
+        {
+          "id": "GHSA-9v7f-9g4p-ffgj",
+          "aliases": [
+            "CVE-2026-102267"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-9v7f-9g4p-ffgj",
+          "summary_excerpt": "### Summary\n\nPyJWT 2.13.0 `PyJWKClient` followed HTTP redirects while fetching a JWKS,\nwithout validating the redirect destination. A configured trusted endpoint\ncould therefore redirect the client to a different host.\n\n### Impact\n\nWhen an application uses `PyJWKClient` with caller-supplied request "
+        },
+        {
+          "id": "GHSA-ffc3-869f-jxw9",
+          "aliases": [
+            "CVE-2026-102268"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-ffc3-869f-jxw9",
+          "summary_excerpt": "**Prerequisites** (both conditions must hold; both are deployment properties, not attacker-controlled at request time):\n\n- The `jwt.decode` allow-list mixes an HMAC algorithm with an asymmetric one, e.g. `algorithms=[\"ES256\", \"HS256\"]` (the RFC 8725 footgun the guard exists to backstop).\n- The verif"
+        },
+        {
+          "id": "GHSA-p4g4-x82p-q773",
+          "aliases": [
+            "CVE-2026-102271"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-p4g4-x82p-q773",
+          "summary_excerpt": "### Summary\n\n`HMACAlgorithm.prepare_key` blocks asymmetric keys from being used as HMAC secrets by searching for text markers only. It looks for `-----BEGIN` and for an `ssh-` prefix. The same key in DER form is binary ASN.1 and has neither marker, so it passes the check and is used as an HMAC secre"
+        },
+        {
+          "id": "GHSA-jwrc-g2q2-pq5p",
+          "aliases": [
+            "CVE-2026-102270"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-jwrc-g2q2-pq5p",
+          "summary_excerpt": "### Summary\nThere is a Re-DoS vulnerability in the `is_pem_format` function which results in a intesive CPU usage if an attacker is been able to provide a custom certificate.\n\n\n### Details\nThe problem is that the lazy quantifier `.+?` will always first try to match as little as possible until it fin"
+        },
+        {
+          "id": "GHSA-42vr-xj54-vc7v",
+          "aliases": [
+            "CVE-2026-101918"
+          ],
+          "fixed_in": [
+            "2.15.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-42vr-xj54-vc7v",
+          "summary_excerpt": "## Summary\n\n`PyJWKClient.get_signing_key_from_jwt(token)` \u2014 the first step of the JWKS\nverification flow documented in `docs/usage.rst` \u2014 must decode a token's\npayload before its signature can be checked, via\n`jwt.api_jwt.decode_complete(token, options={\"verify_signature\": False})`.\nThat call parses"
+        },
+        {
+          "id": "PYSEC-2026-4145",
+          "aliases": [
+            "CVE-2026-102268",
+            "GHSA-ffc3-869f-jxw9"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4145",
+          "summary_excerpt": "**Prerequisites** (both conditions must hold; both are deployment properties, not attacker-controlled at request time):\n\n- The `jwt.decode` allow-list mixes an HMAC algorithm with an asymmetric one, e.g. `algorithms=[\"ES256\", \"HS256\"]` (the RFC 8725 footgun the guard exists to backstop).\n- The verif"
+        },
+        {
+          "id": "PYSEC-2026-4149",
+          "aliases": [
+            "CVE-2026-102271",
+            "GHSA-p4g4-x82p-q773"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4149",
+          "summary_excerpt": "### Summary\n\n`HMACAlgorithm.prepare_key` blocks asymmetric keys from being used as HMAC secrets by searching for text markers only. It looks for `-----BEGIN` and for an `ssh-` prefix. The same key in DER form is binary ASN.1 and has neither marker, so it passes the check and is used as an HMAC secre"
+        },
+        {
+          "id": "PYSEC-2026-4152",
+          "aliases": [
+            "CVE-2026-102274",
+            "GHSA-w6j9-cwv2-h6wq"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4152",
+          "summary_excerpt": "## Summary\n\nA malformed RSA JWK inside a JWK Set aborts parsing of the entire set instead of being skipped, because `RSAAlgorithm.from_jwk` can raise a plain `ValueError` that isn't caught by `PyJWKSet`'s per-key error-skipping logic.\n\n## Affected component / version\n\n- Package: `PyJWT` (PyPI, ecosy"
+        },
+        {
+          "id": "PYSEC-2026-4144",
+          "aliases": [
+            "CVE-2026-102267",
+            "GHSA-9v7f-9g4p-ffgj"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4144",
+          "summary_excerpt": "### Summary\n\nPyJWT 2.13.0 `PyJWKClient` followed HTTP redirects while fetching a JWKS,\nwithout validating the redirect destination. A configured trusted endpoint\ncould therefore redirect the client to a different host.\n\n### Impact\n\nWhen an application uses `PyJWKClient` with caller-supplied request "
+        },
+        {
+          "id": "PYSEC-2026-4148",
+          "aliases": [
+            "CVE-2026-102270",
+            "GHSA-jwrc-g2q2-pq5p"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4148",
+          "summary_excerpt": "### Summary\nThere is a Re-DoS vulnerability in the `is_pem_format` function which results in a intesive CPU usage if an attacker is been able to provide a custom certificate.\n\n\n### Details\nThe problem is that the lazy quantifier `.+?` will always first try to match as little as possible until it fin"
+        },
+        {
+          "id": "PYSEC-2026-4140",
+          "aliases": [
+            "CVE-2026-101917",
+            "GHSA-2gx3-rcp4-g85q"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4140",
+          "summary_excerpt": "Summary\nCVE-2026-48524 (GHSA-fhv5-28vv-h8m8, \"PyJWKClient unbounded JWKS endpoint requests via attacker-controlled kid values (DoS)\") was fixed in 2.13.0 by stopping fetch_data() from clearing the cache on a fetch error. That closed one amplification path but did not add the mitigation the advisory'"
+        },
+        {
+          "id": "PYSEC-2026-4141",
+          "aliases": [
+            "CVE-2026-101918",
+            "GHSA-42vr-xj54-vc7v"
+          ],
+          "fixed_in": [
+            "2.15.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4141",
+          "summary_excerpt": "## Summary\n\n`PyJWKClient.get_signing_key_from_jwt(token)` \u2014 the first step of the JWKS\nverification flow documented in `docs/usage.rst` \u2014 must decode a token's\npayload before its signature can be checked, via\n`jwt.api_jwt.decode_complete(token, options={\"verify_signature\": False})`.\nThat call parses"
+        },
+        {
+          "id": "PYSEC-2026-4147",
+          "aliases": [
+            "CVE-2026-102269",
+            "GHSA-hxm8-2xgr-2p9m"
+          ],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4147",
+          "summary_excerpt": "## Summary\n\nPyJWT 2.13.0 accepts compact JWS signature segments containing characters that\nare not in the Base64URL alphabet. Appending `!!!!` to a valid signature does\nnot change the decoded signature bytes or authenticated claims, but it changes\nthe serialized token and its SHA-256 hash. An applic"
+        },
+        {
+          "id": "GHSA-x33g-cr3x-6449",
+          "aliases": [
+            "CVE-2026-102275"
+          ],
+          "fixed_in": [
+            "2.15.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-x33g-cr3x-6449",
+          "summary_excerpt": "### Summary\n\nPyJWT accepts internally inconsistent OKP private JWKs where the declared public key `x` does not correspond to the supplied private key `d`.\n\nWhen `d` is present, `OKPAlgorithm.from_jwk()` constructs the Ed25519/Ed448 private key from `d` without verifying that the public key derived f"
+        },
+        {
+          "id": "PYSEC-2026-4183",
+          "aliases": [
+            "CVE-2026-102275",
+            "GHSA-x33g-cr3x-6449"
+          ],
+          "fixed_in": [
+            "2.15.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-4183",
+          "summary_excerpt": "PyJWT is a Python implementation of JSON Web Token standards. From 2.1.0 until 2.15.0, PyJWT OKPAlgorithm.from_jwk in  jwt/algorithms.py is affected because private-JWK import path does not compare the public key derived from d with x. This occurs when an OKP private JWK supplies non-corresponding x"
+        },
+        {
+          "id": "GHSA-pxh4-856f-4h89",
+          "aliases": [],
+          "fixed_in": [
+            "2.14.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-pxh4-856f-4h89",
+          "summary_excerpt": "### Summary\n\n`HMACAlgorithm.from_jwk` accepts a symmetric (`kty=oct`) JWK whose `k` value is\nthe empty string and returns a zero-length key without raising. When a token is\nthen verified with that key object (a `PyJWK`, or a `PyJWK` resolved by\n`PyJWKSet` / `PyJWKClient`), the HMAC verifier computes"
+        }
+      ],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "pytest",
+      "version": "8.3.5",
+      "vulnerabilities": [
+        {
+          "id": "GHSA-6w46-j5rx-g56g",
+          "aliases": [
+            "CVE-2025-71176",
+            "PYSEC-2026-1845"
+          ],
+          "fixed_in": [
+            "9.0.3"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-6w46-j5rx-g56g",
+          "summary_excerpt": "pytest through 9.0.2 on UNIX relies on directories with the `/tmp/pytest-of-{user}` name pattern, which allows local users to cause a denial of service or possibly gain privileges."
+        },
+        {
+          "id": "PYSEC-2026-1845",
+          "aliases": [
+            "CVE-2025-71176",
+            "GHSA-6w46-j5rx-g56g"
+          ],
+          "fixed_in": [
+            "9.0.3"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-1845",
+          "summary_excerpt": "pytest through 9.0.2 on UNIX relies on directories with the `/tmp/pytest-of-{user}` name pattern, which allows local users to cause a denial of service or possibly gain privileges."
+        }
+      ],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "python-dotenv",
+      "version": "1.2.4",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "scikit-learn",
+      "version": "1.6.1",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "scipy",
+      "version": "1.15.2",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "SQLAlchemy",
+      "version": "2.0.40",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "starlette",
+      "version": "0.46.2",
+      "vulnerabilities": [
+        {
+          "id": "GHSA-2c2j-9gv5-cj73",
+          "aliases": [
+            "CVE-2025-54121",
+            "PYSEC-2026-1941"
+          ],
+          "fixed_in": [
+            "0.47.2"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-2c2j-9gv5-cj73",
+          "summary_excerpt": "### Summary\nWhen parsing a multi-part form with large files (greater than the [default max spool size](https://github.com/encode/starlette/blob/fa5355442753f794965ae1af0f87f9fec1b9a3de/starlette/formparsers.py#L126)) `starlette` will block the main thread to roll the file over to disk. This blocks t"
+        },
+        {
+          "id": "GHSA-7f5h-v6xp-fcq8",
+          "aliases": [
+            "CVE-2025-62727",
+            "PYSEC-2026-1942"
+          ],
+          "fixed_in": [
+            "0.49.1"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-7f5h-v6xp-fcq8",
+          "summary_excerpt": "### Summary\nAn unauthenticated attacker can send a crafted HTTP Range header that triggers quadratic-time processing in Starlette's `FileResponse` Range parsing/merging logic. This enables CPU exhaustion per request, causing denial\u2011of\u2011service for endpoints serving files (e.g., `StaticFiles` or any u"
+        },
+        {
+          "id": "PYSEC-2026-161",
+          "aliases": [
+            "CVE-2026-48710",
+            "GHSA-86qp-5c8j-p5mr",
+            "X41-2026-002"
+          ],
+          "fixed_in": [
+            "1.0.1"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-161",
+          "summary_excerpt": "Starlette reconstructs the requested URL based on the HTTP Host request header and requested path, but does not perform any validation of the Host header value. This allows attackers to inject paths into the host part, prepending the actual path. However, routing in Starlette is based on the actual "
+        },
+        {
+          "id": "GHSA-86qp-5c8j-p5mr",
+          "aliases": [
+            "CVE-2026-48710",
+            "PYSEC-2026-161",
+            "X41-2026-002"
+          ],
+          "fixed_in": [
+            "1.0.1"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-86qp-5c8j-p5mr",
+          "summary_excerpt": "### Summary\nIn affected versions, the HTTP `Host` request header was not validated before being used to reconstruct `request.url`. Because the routing algorithm relies on the raw HTTP path while `request.url` is rebuilt from the `Host` header, a malformed header could make `request.url.path` differ "
+        },
+        {
+          "id": "GHSA-wqp7-x3pw-xc5r",
+          "aliases": [
+            "CVE-2026-48818",
+            "PYSEC-2026-2281"
+          ],
+          "fixed_in": [
+            "1.1.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-wqp7-x3pw-xc5r",
+          "summary_excerpt": "### Summary\n\nWhen serving static files on Windows, `StaticFiles` resolves the requested path with [`os.path.realpath`](https://docs.python.org/3/library/os.path.html#os.path.realpath). If a UNC path (such as `\\\\attacker.com\\share`) reaches the resolver, `realpath` causes the process to open a connec"
+        },
+        {
+          "id": "GHSA-x746-7m8f-x49c",
+          "aliases": [
+            "CVE-2026-48817",
+            "PYSEC-2026-2280"
+          ],
+          "fixed_in": [
+            "1.1.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-x746-7m8f-x49c",
+          "summary_excerpt": "### Summary\n\nWhen dispatching a request, `HTTPEndpoint` selects the handler by lowercasing the HTTP method and looking it up as an attribute with `getattr`, without restricting the lookup to a known set of HTTP verbs.\n\nWhen an `HTTPEndpoint` subclass is registered through `Route(...)` without an exp"
+        },
+        {
+          "id": "GHSA-82w8-qh3p-5jfq",
+          "aliases": [
+            "CVE-2026-54283",
+            "PYSEC-2026-249"
+          ],
+          "fixed_in": [
+            "1.3.1"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-82w8-qh3p-5jfq",
+          "summary_excerpt": "### Summary\n`request.form()` accepts `max_fields` and `max_part_size` to bound resource consumption while parsing form data. These limits are enforced for `multipart/form-data`, but silently ignored for `application/x-www-form-urlencoded`. An unauthenticated attacker can therefore send a urlencoded "
+        },
+        {
+          "id": "GHSA-jp82-jpqv-5vv3",
+          "aliases": [
+            "CVE-2026-54282",
+            "PYSEC-2026-248"
+          ],
+          "fixed_in": [
+            "1.3.0"
+          ],
+          "link": "https://osv.dev/vulnerability/GHSA-jp82-jpqv-5vv3",
+          "summary_excerpt": "### Summary\n\nIn affected versions, the HTTP request path is not validated before being used to reconstruct `request.url`. Because `request.url` is rebuilt by concatenating `{scheme}://{host}{path}` and re-parsing the result, a path that does not begin with `/` (for example `@google.com`) moves the a"
+        },
+        {
+          "id": "PYSEC-2026-249",
+          "aliases": [
+            "CVE-2026-54283",
+            "GHSA-82w8-qh3p-5jfq"
+          ],
+          "fixed_in": [
+            "1.3.1"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-249",
+          "summary_excerpt": "Starlette is a lightweight ASGI framework/toolkit. From 0.4.1 until 1.3.1, request.form() accepts max_fields and max_part_size to bound resource consumption while parsing form data. These limits are enforced for multipart/form-data, but silently ignored for application/x-www-form-urlencoded. An unau"
+        },
+        {
+          "id": "PYSEC-2026-248",
+          "aliases": [
+            "CVE-2026-54282",
+            "GHSA-jp82-jpqv-5vv3"
+          ],
+          "fixed_in": [
+            "1.3.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-248",
+          "summary_excerpt": "Starlette is a lightweight ASGI framework/toolkit. Prior to 1.3.0, the HTTP request path is not validated before being used to reconstruct request.url. Because request.url is rebuilt by concatenating {scheme}://{host}{path} and re-parsing the result, a path that does not begin with / (for example @g"
+        },
+        {
+          "id": "PYSEC-2026-1942",
+          "aliases": [
+            "CVE-2025-62727",
+            "GHSA-7f5h-v6xp-fcq8"
+          ],
+          "fixed_in": [
+            "0.49.1"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-1942",
+          "summary_excerpt": "### Summary\nAn unauthenticated attacker can send a crafted HTTP Range header that triggers quadratic-time processing in Starlette's `FileResponse` Range parsing/merging logic. This enables CPU exhaustion per request, causing denial\u2011of\u2011service for endpoints serving files (e.g., `StaticFiles` or any u"
+        },
+        {
+          "id": "PYSEC-2026-1941",
+          "aliases": [
+            "CVE-2025-54121",
+            "GHSA-2c2j-9gv5-cj73"
+          ],
+          "fixed_in": [
+            "0.47.2"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-1941",
+          "summary_excerpt": "### Summary\nWhen parsing a multi-part form with large files (greater than the [default max spool size](https://github.com/encode/starlette/blob/fa5355442753f794965ae1af0f87f9fec1b9a3de/starlette/formparsers.py#L126)) `starlette` will block the main thread to roll the file over to disk. This blocks t"
+        },
+        {
+          "id": "PYSEC-2026-2281",
+          "aliases": [
+            "CVE-2026-48818",
+            "GHSA-wqp7-x3pw-xc5r"
+          ],
+          "fixed_in": [
+            "1.1.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-2281",
+          "summary_excerpt": "Starlette is a lightweight ASGI framework/toolkit. In versions 1.0.1 and earlier, StaticFiles on Windows is vulnerable to SSRF. An UNC path such as \\\\attacker.com\\share can cause os.path.realpath to initiate an outbound SMB connection before the path is rejected, exposing the service account\u2019s NTLMv"
+        },
+        {
+          "id": "PYSEC-2026-2280",
+          "aliases": [
+            "CVE-2026-48817",
+            "GHSA-x746-7m8f-x49c"
+          ],
+          "fixed_in": [
+            "1.1.0"
+          ],
+          "link": "https://osv.dev/vulnerability/PYSEC-2026-2280",
+          "summary_excerpt": "Starlette is a lightweight ASGI framework/toolkit. In versions 1.0.1 and below, when dispatching a request, HTTPEndpoint selects the handler by lowercasing the HTTP method and looking it up as an attribute with getattr, without restricting the lookup to a known set of HTTP verbs. When an HTTPEndpoin"
+        }
+      ],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "threadpoolctl",
+      "version": "3.8.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "typing-inspection",
+      "version": "0.4.5",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "typing_extensions",
+      "version": "4.16.0",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "tzdata",
+      "version": "2026.6",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    },
+    {
+      "package": "uvicorn",
+      "version": "0.34.2",
+      "vulnerabilities": [],
+      "source": "PyPI version JSON"
+    }
+  ],
+  "npm": {
+    "auditReportVersion": 2,
+    "vulnerabilities": {
+      "postcss": {
+        "name": "postcss",
+        "severity": "high",
+        "isDirect": true,
+        "via": [
+          {
+            "source": 1117015,
+            "name": "postcss",
+            "dependency": "postcss",
+            "title": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+            "url": "https://github.com/advisories/GHSA-qx2v-qp2m-jg93",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-79"
+            ],
+            "cvss": {
+              "score": 6.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+            },
+            "range": "<8.5.10"
+          },
+          {
+            "source": 1124252,
+            "name": "postcss",
+            "dependency": "postcss",
+            "title": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+            "url": "https://github.com/advisories/GHSA-6g55-p6wh-862q",
+            "severity": "high",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+            },
+            "range": "<=8.5.11"
+          },
+          {
+            "source": 1130709,
+            "name": "postcss",
+            "dependency": "postcss",
+            "title": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+            "url": "https://github.com/advisories/GHSA-fxqj-rqcc-2cmp",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=8.5.22"
+          },
+          {
+            "source": 1139510,
+            "name": "postcss",
+            "dependency": "postcss",
+            "title": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+            "url": "https://github.com/advisories/GHSA-r28c-9q8g-f849",
+            "severity": "high",
+            "cwe": [
+              "CWE-22"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+            },
+            "range": "<=8.5.17"
+          }
+        ],
+        "effects": [],
+        "range": "<=8.5.22",
+        "nodes": [
+          "node_modules/postcss"
+        ],
+        "fixAvailable": {
+          "name": "postcss",
+          "version": "8.5.34",
+          "isSemVerMajor": false
+        }
+      },
+      "react-router": {
+        "name": "react-router",
+        "severity": "high",
+        "isDirect": false,
+        "via": [
+          {
+            "source": 1112053,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router vulnerable to XSS via Open Redirects",
+            "url": "https://github.com/advisories/GHSA-2w69-qvjg-hvjx",
+            "severity": "high",
+            "cwe": [
+              "CWE-79"
+            ],
+            "cvss": {
+              "score": 8,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N"
+            },
+            "range": ">=7.0.0 <=7.11.0"
+          },
+          {
+            "source": 1112056,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router has unexpected external redirect via untrusted paths",
+            "url": "https://github.com/advisories/GHSA-9jcx-v3wj-wh4m",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-601"
+            ],
+            "cvss": {
+              "score": 6.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
+            },
+            "range": ">=7.0.0 <7.9.6"
+          },
+          {
+            "source": 1120063,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router's vendored turbo-stream v2 allows arbitrary constructor invocation via TYPE_ERROR deserialization leading to Unauth RCE",
+            "url": "https://github.com/advisories/GHSA-49rj-9fvp-4h2h",
+            "severity": "high",
+            "cwe": [
+              "CWE-502"
+            ],
+            "cvss": {
+              "score": 8.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "range": ">=7.0.0 <=7.14.1"
+          },
+          {
+            "source": 1120069,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router vulnerable to DoS via unbounded path expansion in __manifest endpoint",
+            "url": "https://github.com/advisories/GHSA-8x6r-g9mw-2r78",
+            "severity": "high",
+            "cwe": [
+              "CWE-400"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.0.0 <7.15.0"
+          },
+          {
+            "source": 1120081,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router vulnerable to Denial of Service via reflected user input in single-fetch",
+            "url": "https://github.com/advisories/GHSA-rxv8-25v2-qmq8",
+            "severity": "high",
+            "cwe": [
+              "CWE-770"
+            ],
+            "cvss": {
+              "score": 7.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+            },
+            "range": ">=7.0.0 <7.14.0"
+          },
+          {
+            "source": 1120382,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router has CSRF issue in Action/Server Action Request Processing",
+            "url": "https://github.com/advisories/GHSA-h5cw-625j-3rxh",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-346",
+              "CWE-352"
+            ],
+            "cvss": {
+              "score": 6.5,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+            },
+            "range": ">=7.0.0 <=7.11.0"
+          },
+          {
+            "source": 1124268,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass)",
+            "url": "https://github.com/advisories/GHSA-wrjc-x8rr-h8h6",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-601"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <7.18.0"
+          },
+          {
+            "source": 1124272,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration",
+            "url": "https://github.com/advisories/GHSA-337j-9hxr-rhxg",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-470"
+            ],
+            "cvss": {
+              "score": 6.1,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+            },
+            "range": ">=6.4.0 <7.18.0"
+          },
+          {
+            "source": 1124276,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router: Unauthenticated Denial of Service via Inefficient Route Matching",
+            "url": "https://github.com/advisories/GHSA-chx6-hx7r-mcp5",
+            "severity": "high",
+            "cwe": [
+              "CWE-400",
+              "CWE-407"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=7.0.0 <7.18.0"
+          },
+          {
+            "source": 1136304,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router's same-origin redirect with path starting // causes open redirect via protocol-relative URL reinterpretation",
+            "url": "https://github.com/advisories/GHSA-2j2x-hqr9-3h42",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-601"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=7.0.0 <7.14.1"
+          },
+          {
+            "source": 1193653,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router has stored XSS via unescaped Location header in prerendered redirect HTML",
+            "url": "https://github.com/advisories/GHSA-f22v-gfqf-p8f3",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-79"
+            ],
+            "cvss": {
+              "score": 5.4,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+            },
+            "range": ">=7.5.1 <7.13.2"
+          },
+          {
+            "source": 1193655,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router SSR XSS in ScrollRestoration",
+            "url": "https://github.com/advisories/GHSA-8v8x-cx79-35w7",
+            "severity": "high",
+            "cwe": [
+              "CWE-79"
+            ],
+            "cvss": {
+              "score": 8.2,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N"
+            },
+            "range": ">=7.0.0 <7.12.0"
+          },
+          {
+            "source": 1193657,
+            "name": "react-router",
+            "dependency": "react-router",
+            "title": "React Router has XSS Vulnerability",
+            "url": "https://github.com/advisories/GHSA-3cgp-3xvw-98x8",
+            "severity": "high",
+            "cwe": [
+              "CWE-79"
+            ],
+            "cvss": {
+              "score": 7.6,
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:L/A:N"
+            },
+            "range": ">=7.0.0 <=7.8.2"
+          }
+        ],
+        "effects": [
+          "react-router-dom"
+        ],
+        "range": "6.0.0 - 7.17.0",
+        "nodes": [
+          "node_modules/react-router"
+        ],
+        "fixAvailable": {
+          "name": "react-router-dom",
+          "version": "7.18.7",
+          "isSemVerMajor": false
+        }
+      },
+      "react-router-dom": {
+        "name": "react-router-dom",
+        "severity": "high",
+        "isDirect": true,
+        "via": [
+          "react-router"
+        ],
+        "effects": [],
+        "range": "7.0.0-pre.0 - 7.11.0",
+        "nodes": [
+          "node_modules/react-router-dom"
+        ],
+        "fixAvailable": {
+          "name": "react-router-dom",
+          "version": "7.18.7",
+          "isSemVerMajor": false
+        }
+      },
+      "vite": {
+        "name": "vite",
+        "severity": "high",
+        "isDirect": true,
+        "via": [
+          {
+            "source": 1107324,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite middleware may serve files starting with the same name with the public directory",
+            "url": "https://github.com/advisories/GHSA-g4jq-h2w9-997c",
+            "severity": "low",
+            "cwe": [
+              "CWE-22",
+              "CWE-200",
+              "CWE-284"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <=6.3.5"
+          },
+          {
+            "source": 1107328,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite's `server.fs` settings were not applied to HTML files",
+            "url": "https://github.com/advisories/GHSA-jqfw-vq24-v9c3",
+            "severity": "low",
+            "cwe": [
+              "CWE-23",
+              "CWE-200",
+              "CWE-284"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <=6.3.5"
+          },
+          {
+            "source": 1109135,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "vite allows server.fs.deny bypass via backslash on Windows",
+            "url": "https://github.com/advisories/GHSA-93m4-6634-74q7",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <=6.4.0"
+          },
+          {
+            "source": 1116229,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+            "url": "https://github.com/advisories/GHSA-4w7w-66w2-5vf9",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.1"
+          },
+          {
+            "source": 1116234,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
+            "url": "https://github.com/advisories/GHSA-p9ff-h696-f583",
+            "severity": "high",
+            "cwe": [
+              "CWE-200",
+              "CWE-306"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": ">=6.0.0 <=6.4.1"
+          },
+          {
+            "source": 1120784,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+            "url": "https://github.com/advisories/GHSA-v6wh-96g9-6wx3",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-73",
+              "CWE-522"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.2"
+          },
+          {
+            "source": 1242622,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+            "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-78"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242651,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+            "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-88"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242658,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+            "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+            "severity": "high",
+            "cwe": [
+              "CWE-77"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242724,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite: Cross origin script execution through Vite custom middleware",
+            "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+            "severity": "low",
+            "cwe": [
+              "CWE-80"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1242730,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+            "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-284"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.3"
+          },
+          {
+            "source": 1243432,
+            "name": "vite",
+            "dependency": "vite",
+            "title": "vite: `server.fs.deny` bypass on Windows alternate paths",
+            "url": "https://github.com/advisories/GHSA-fx2h-pf6j-xcff",
+            "severity": "moderate",
+            "cwe": [
+              "CWE-22",
+              "CWE-200"
+            ],
+            "cvss": {
+              "score": 0,
+              "vectorString": null
+            },
+            "range": "<=6.4.2"
+          }
+        ],
+        "effects": [],
+        "range": "<=6.4.3",
+        "nodes": [
+          "node_modules/vite"
+        ],
+        "fixAvailable": {
+          "name": "vite",
+          "version": "6.4.6",
+          "isSemVerMajor": false
+        }
+      }
+    },
+    "metadata": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 4,
+        "critical": 0,
+        "total": 4
+      },
+      "dependencies": {
+        "prod": 48,
+        "dev": 178,
+        "optional": 53,
+        "peer": 11,
+        "peerOptional": 0,
+        "total": 227
+      }
+    }
+  },
+  "npm_return_code": 1
+}

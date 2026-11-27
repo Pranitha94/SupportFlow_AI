@@ -32,7 +32,7 @@ Pydantic/request validation:
 {"error":{"code":"validation","message":"Invalid input","details":[{"field":"body.version","message":"Field required"}]}}
 ```
 
-The exact field/message depends on the failure. Not every server failure has a custom JSON handler: database/provider/model issues outside handled paths can still yield a server error. Responses traversing the logging middleware include `X-Request-ID` and `X-Content-Type-Options: nosniff`; structured application logs record request ID, method, status and duration, not request contents or credentials.
+The exact field/message depends on the failure. Unexpected application exceptions return a generic JSON 500 without exception text. Framework routing errors can still use their standard response shape; no internal detail should be inferred from a generic failure. Responses traversing the logging middleware include `X-Request-ID` and `X-Content-Type-Options: nosniff`; structured application logs record request ID, method, status and duration, not request contents or credentials.
 
 Common statuses: 401 missing/invalid/expired bearer; 403 insufficient role; 404 absent or inaccessible resource; 409 duplicate email/stale ticket/stale or already approved draft; 422 invalid input/workflow/guardrail; 429 endpoint rate limit. Rate limiting is process-local, per client host/path, 15 calls per rolling minute on register, login, classify and draft generation.
 
