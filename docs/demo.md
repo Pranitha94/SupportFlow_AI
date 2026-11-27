@@ -88,7 +88,7 @@ Use a narrow browser viewport (the automation uses 390×844). Show the mobile na
 - [Administration](../artifacts/screenshots/administration.png)
 - [Mobile knowledge](../artifacts/screenshots/mobile-knowledge.png)
 
-The worker execution log records four passing real Chromium journeys covering customer, agent, admin/KB/analytics and mobile registration/navigation, against real APIs. Consult [verification](verification.md) for reviewed execution details and `artifacts/verification.json` for raw command history, including intermediate failures. The configured workflow is not evidence of remote green CI. No live Ollama run or production deployment is claimed.
+The worker execution log records four passing real Chromium journeys covering customer, agent, admin/KB/analytics and mobile registration/navigation, against real APIs. Consult [verification](verification.md) for reviewed execution details and `artifacts/verification.json` for raw command history, including intermediate failures. Remote acceptance run `45930070457` passed for commit `a8283e1` on Ubuntu 24.04; the exact job/step conclusions are in `../artifacts/github_ci.json`. No live Ollama run or production deployment is claimed.
 
 To intentionally rerun browser acceptance after installing Python dependencies/browser (it writes screenshots and demo records):
 

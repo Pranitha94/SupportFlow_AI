@@ -1,4 +1,5 @@
 {
+  "checkpoint": "Initial source-review and local-acceptance release; later CI-only runner correction and remote results are recorded in github_ci.json",
   "independent_review": {
     "passed": true,
     "security_concerns": [],
@@ -104,6 +105,6 @@
     "No production deployment or load benchmark",
     "Rate limit process-local and shared by NAT IP",
     "Small synthetic ML holdout only",
-    "Remote CI pending initial publication"
+    "OS file-lock support required for shared local ML artifacts"
   ]
 }

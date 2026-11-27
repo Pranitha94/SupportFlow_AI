@@ -59,6 +59,21 @@ All passwords above are deliberately published, local-only demo credentials. To 
 
 `artifacts/model_metrics.json` contains the actual deterministic evaluation: 48 training scenarios, 16 holdout scenarios, accuracy **0.9375**, macro F1 **0.9365079365079365**, per-class performance and confusion matrix. The split is scenario-group-disjoint. These are **small, hand-authored synthetic-data metrics**, not production accuracy or customer outcomes. Confidence is not calibrated; low confidence triggers manual review. Model artifacts are generated locally and ignored by Git.
 
+## GitHub publication and remote acceptance
+
+The implementation was published to `Pranitha94/SupportFlow_AI` on `main`; the remote ref was read back and matched the local commit. The first remote run (`45929176756`, commit `a632b8c`) failed during browser installation because `ubuntu-latest` selected Ubuntu 26.04, unsupported by the pinned Playwright 1.51.0 package. No application gate from that failed run is counted as passed.
+
+The reviewed CI-only correction pins `ubuntu-24.04` without removing or weakening any acceptance step. **Run `45930070457` completed successfully for commit `a8283e1ce94d8c11f0fa6f8b1059d11997400046` on November 27, 2026.** Both workflow-run and individual job/step conclusions were read from GitHub's API, and the actual job log confirmed:
+
+- PostgreSQL: **32 passed**.
+- SQLite: **28 passed, 4 skipped** (PostgreSQL concurrency-only tests).
+- Full Docker Compose build/start and explicit fictional seed: passed.
+- Dedicated PostgreSQL upgrade, seed twice, downgrade and upgrade: passed.
+- Frontend TypeScript and production build: passed.
+- Chromium: **4 journeys passed**, real APIs with no mocked backend.
+
+`artifacts/github_ci.json` records the exact tested SHA, run URL and all step conclusions, preserving the failed initial attempt as historical evidence. A subsequent documentation/evidence-only commit may use `[skip ci]` to avoid rerunning unchanged application gates; CI success belongs to the exact tested implementation SHA above, not automatically to that later documentation commit.
+
 ## Boundaries and outstanding external checks
 
 - Live Ollama inference has **not** been verified. Demo drafts are explicitly simulated; provider timeout/failure fallback is tested with a controlled failure.

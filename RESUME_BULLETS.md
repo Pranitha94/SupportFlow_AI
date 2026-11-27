@@ -2,7 +2,7 @@
 
 > **Verification:** Local acceptance and independent source review passed. This is a portfolio demo, not production certification. See the verification record for exact results and remote CI status.
 
-Use these as **project** bullets, not employment claims. Choose only the ones you can explain from the code and demonstrate. No customer adoption, production deployment, remote CI result, throughput, latency, time savings or revenue metric is established.
+Use these as **project** bullets, not employment claims. Choose only the ones you can explain from the code and demonstrate. No customer adoption, production deployment, throughput, latency, time savings or revenue metric is established. Remote CI success is established for the exact tested commit recorded in `docs/verification.md`.
 
 ## Concise project entry
 
@@ -36,7 +36,7 @@ The rounded macro F1 above corresponds to `0.9365079365079365` in `artifacts/mod
 
 ### Engineering / verification
 
-- Authored a GitHub Actions acceptance workflow for PostgreSQL and SQLite regressions, frontend typecheck/build, migration/seed checks and real-browser journeys; remote execution status is not claimed.
+- Authored a GitHub Actions acceptance workflow for PostgreSQL and SQLite regressions, frontend typecheck/build, migration/seed checks and real-browser journeys; verified remotely on Ubuntu 24.04 for commit `a8283e1` (run `45930070457`).
 - Built a key-free local demo with idempotent, explicitly invoked fictional seeding and reproducible grouped synthetic-model evaluation.
 
 ## Evidence and wording guardrails
@@ -57,7 +57,7 @@ Do **not** claim:
 - “94% accurate on customer tickets”: the holdout is 16 synthetic scenarios only.
 - “Production-ready secure multi-tenant platform”: no tenant isolation or full operational/security hardening.
 - “Autonomous AI customer service” or “LLM fine-tuning”: no automatic send/tools, and classifier is logistic regression.
-- “Deployed to AWS/Azure,” “serves thousands,” “CI passing,” or “live Ollama verified”: not established by local evidence.
+- “Deployed to AWS/Azure,” “serves thousands,” or “live Ollama verified”: not established. Qualify CI success with the exact tested commit/run rather than claiming every future commit is green.
 - “Full ticket CRUD” if interpreted as deletion: create/read/update exist; delete does not.
 - “Built a vector database RAG system”: retrieval is TF-IDF/cosine over the current SQL KB, not embeddings.
 - “Tamper-proof audit trail” or “prompt-injection-proof”: neither is guaranteed.

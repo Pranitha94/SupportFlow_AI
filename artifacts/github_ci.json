@@ -1,0 +1,224 @@
+{
+  "read_at": "2026-11-27T02:47:46.053436+00:00",
+  "implementation_sha": "a8283e1ce94d8c11f0fa6f8b1059d11997400046",
+  "run_id": 45930070457,
+  "url": "https://github.com/Pranitha94/SupportFlow_AI/actions/runs/45930070457",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 140280408457,
+      "name": "verify",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install test and browser dependencies",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Build and start complete Compose stack",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Explicit fictional demo seed",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Dedicated PostgreSQL migration and seed verification",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "PostgreSQL regressions (never demo DB)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "SQLite compatibility regressions",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Frontend typecheck and production build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Real browser acceptance against Compose",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Capture service state",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Stop only this project",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "previous_attempt": {
+    "read_at": "2026-11-27T02:35:37.664361+00:00",
+    "implementation_sha": "a632b8c3068ac8ed7233af28205e5aa78ff792de",
+    "run_id": 45929176756,
+    "url": "https://github.com/Pranitha94/SupportFlow_AI/actions/runs/45929176756",
+    "status": "completed",
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "id": 140277547755,
+        "name": "verify",
+        "conclusion": "failure",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install test and browser dependencies",
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "name": "Build and start complete Compose stack",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Explicit fictional demo seed",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Dedicated PostgreSQL migration and seed verification",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "PostgreSQL regressions (never demo DB)",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "SQLite compatibility regressions",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Frontend typecheck and production build",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Real browser acceptance against Compose",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Capture service state",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Stop only this project",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  }
+}

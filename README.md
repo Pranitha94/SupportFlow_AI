@@ -163,7 +163,7 @@ Training also happens on demand when model or metrics files are missing. Joblib 
 
 ## Verification and development commands
 
-See [verification record](docs/verification.md) and `artifacts/verification.json` for executed commands, outcomes and historical failures. Final local acceptance passed **32 PostgreSQL tests**, **28 SQLite tests with 4 PostgreSQL-only skips**, a production frontend build, and **four Chromium journeys against the rebuilt Docker application**, with no mocked API. Independent corrective source review passed. A GitHub Actions workflow is configured; its remote execution status is recorded separately. Live Ollama, load testing and production deployment remain unverified.
+See [verification record](docs/verification.md) and `artifacts/verification.json` for executed commands, outcomes and historical failures. Final local acceptance passed **32 PostgreSQL tests**, **28 SQLite tests with 4 PostgreSQL-only skips**, a production frontend build, and **four Chromium journeys against the rebuilt Docker application**, with no mocked API. Independent corrective source review passed. **GitHub Actions acceptance also passed on Ubuntu 24.04 for commit `a8283e1ce94d8c11f0fa6f8b1059d11997400046` (run `45930070457`)**, including the full Compose stack, migrations/seed, both database suites, frontend build and four browser journeys. See `artifacts/github_ci.json` for exact job/step evidence. Live Ollama, load testing and production deployment remain unverified.
 
 Commands below are for deliberate local verification, not a claim that executing documentation ran them. Tests drop/recreate tables; never point them at a demo/production DB.
 

@@ -203,4 +203,4 @@ Artifacts are fixed trusted local files and missing artifacts trigger training. 
 
 ## Verification boundary
 
-[Verification](verification.md) and `artifacts/verification.json` distinguish commands and outcomes. Pytest fixtures rebuild tables from metadata; separate migration checks are needed to validate Alembic. PostgreSQL concurrency cases intentionally skip on SQLite. Playwright exercises the running application with real APIs and creates screenshots/demo records. The workflow configures these gates, but a remote green CI run, production rollout and live Ollama execution are not asserted here.
+[Verification](verification.md) and `artifacts/verification.json` distinguish commands and outcomes. Pytest fixtures rebuild tables from metadata; separate migration checks are needed to validate Alembic. PostgreSQL concurrency cases intentionally skip on SQLite. Playwright exercises the running application with real APIs and creates screenshots/demo records. Remote run `45930070457` passed these gates on Ubuntu 24.04 for commit `a8283e1`; see `../artifacts/github_ci.json`. Production rollout and live Ollama execution remain unverified.

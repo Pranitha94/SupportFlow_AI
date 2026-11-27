@@ -2,7 +2,7 @@
 
 > **Verification:** Local acceptance and independent source review passed. This is a portfolio demo, not production certification. See the verification record for exact results and remote CI status.
 
-This guide is grounded in the current code, not a proposed feature list. Use [architecture](docs/architecture.md), [API](docs/API.md), [data notes](data/README.md) and [verification](docs/verification.md) as supporting material. Describe this as a local portfolio application with fictional records. Do not imply employment experience, real customers, production rollout, remote green CI or measured business impact.
+This guide is grounded in the current code, not a proposed feature list. Use [architecture](docs/architecture.md), [API](docs/API.md), [data notes](data/README.md) and [verification](docs/verification.md) as supporting material. Describe this as a local portfolio application with fictional records. Do not imply employment experience, real customers, production rollout or measured business impact. Remote CI passed for the exact commit/run recorded in the verification document; do not imply broader deployment certification.
 
 ## 1. Project pitch and boundaries
 
@@ -269,7 +269,7 @@ All seeded timestamps and traffic are fictional. A changing real API count is no
 
 The worker command log records four passing Chromium journeys using real application APIs against the Docker app: customer, agent, admin/KB/analytics and mobile registration/navigation. Screenshots are captured under `artifacts/screenshots`. Backend tests cover authentication/authorization, workflow/conflicts, operations, seed, ML, draft safety and database safeguards; PostgreSQL-specific cases exercise overlapping writes/approvals. Read `docs/verification.md` and the raw command log for exact executed results, including intermediate failures and reviewed final state.
 
-This guide does not claim to rerun the suites. Live Ollama, production deployment, load/security certification and remote CI success are unverified.
+This guide does not claim to rerun the suites. Live Ollama, production deployment and load/security certification remain unverified. Remote CI is verified for commit `a8283e1` and run `45930070457`; its PostgreSQL/SQLite tests, migration/seed, Compose, build and browser gates passed.
 
 ### Why both API tests and real browser tests?
 
