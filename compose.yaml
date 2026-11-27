@@ -1,0 +1,50 @@
+name: supportflow
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: supportflow
+      POSTGRES_PASSWORD: local_only
+      POSTGRES_DB: supportflow
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U supportflow -d supportflow"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  backend:
+    build: .
+    environment:
+      DEMO_MODE: 'true'
+      # Trust only the fixed nginx peer, not the bridge gateway/direct callers.
+      TRUSTED_PROXY_IPS: '172.30.80.10'
+      DATABASE_URL: postgresql+psycopg://supportflow:local_only@db:5432/supportflow
+    ports: ["127.0.0.1:${SUPPORTFLOW_API_PORT:-8010}:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+  frontend:
+    build: ./frontend
+    networks:
+      default:
+        ipv4_address: 172.30.80.10
+    ports: ["127.0.0.1:5173:80"]
+    depends_on:
+      backend: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.30.80.0/24
+volumes:
+  pgdata:

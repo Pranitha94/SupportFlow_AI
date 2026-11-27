@@ -1,0 +1,19 @@
+{
+  "checkpoint": "parent-local-acceptance",
+  "execution_date": "2026-11-26",
+  "baseline": "unavailable: new repository",
+  "gates": [
+    {"command": "docker compose up --build -d --wait --wait-timeout 180", "return_code": 0, "services": {"db": "healthy", "backend": "healthy", "frontend": "healthy"}},
+    {"command": ".venv/Scripts/python.exe -m pytest -q", "database": "SQLite ./test.db", "return_code": 0, "passed": 18, "skipped": 2, "skip_reason": "PostgreSQL overlapping request acceptance"},
+    {"command": ".venv/Scripts/python.exe -m pytest -q", "environment": {"TEST_DATABASE_URL": "postgresql+psycopg://supportflow:local_only@127.0.0.1:5433/supportflow_acceptance_test"}, "return_code": 0, "passed": 20, "skipped": 0},
+    {"commands": ["python -m alembic upgrade head", "python -m backend.seed", "python -m backend.seed", "python -m alembic downgrade base", "python -m alembic upgrade head"], "environment": {"DEMO_MODE": "true", "DATABASE_URL": "postgresql+psycopg://supportflow:local_only@127.0.0.1:5433/supportflow_acceptance_test"}, "database_initial_state": "freshly created dedicated test database", "return_codes": [0, 0, 0, 0, 0]},
+    {"command": "npm.cmd --prefix frontend run build", "return_code": 0, "includes": ["tsc --noEmit", "vite build"], "warnings": ["Main JavaScript bundle exceeds Vite 500 kB warning threshold"]},
+    {"command": ".venv/Scripts/python.exe e2e/journey.py", "return_code": 0, "journeys": 4, "passed": 4, "browser": "chromium", "mocked_api": false, "target": "Docker Compose frontend with PostgreSQL backend"},
+    {"request": "GET http://127.0.0.1:5173/api/health", "response": {"status": "ok", "database": "postgresql"}}
+  ],
+  "ml_metrics_source": "artifacts/model_metrics.json",
+  "live_ollama_verified": false,
+  "remote_ci_verified_at_this_checkpoint": false,
+  "independent_review_status_at_this_checkpoint": "pending",
+  "notes": ["Historical RED and failed runs remain in verification.json.", "Raw command recorder does not record environment overrides; this checkpoint supplies exact database context.", "An old test database retained Alembic version metadata after pytest removed tables. Fresh-database migration verification passed."]
+}

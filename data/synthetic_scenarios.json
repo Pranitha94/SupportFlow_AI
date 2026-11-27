@@ -1,0 +1,325 @@
+{
+  "provenance": "Hand-authored fictional support scenarios for this demo. No customer data, no scraped material. Each scenario is an independent group; no template substitutions or train/test variants. Small synthetic evaluation is not a real-world benchmark.",
+  "rows": [
+    {
+      "group": "billing-00",
+      "category": "billing",
+      "text": "An invoice shows two charges for one subscription payment."
+    },
+    {
+      "group": "billing-01",
+      "category": "billing",
+      "text": "My credit card payment was declined when renewing the plan."
+    },
+    {
+      "group": "billing-02",
+      "category": "billing",
+      "text": "The billing statement includes a tax amount I cannot explain."
+    },
+    {
+      "group": "billing-03",
+      "category": "billing",
+      "text": "Where can I download a receipt for the annual subscription?"
+    },
+    {
+      "group": "billing-04",
+      "category": "billing",
+      "text": "The refund approved last week has not appeared on my bank statement."
+    },
+    {
+      "group": "billing-05",
+      "category": "billing",
+      "text": "How do I replace the payment card used for monthly invoices?"
+    },
+    {
+      "group": "billing-06",
+      "category": "billing",
+      "text": "Our company needs the billing address corrected on an invoice."
+    },
+    {
+      "group": "billing-07",
+      "category": "billing",
+      "text": "I cancelled my subscription but another payment was collected."
+    },
+    {
+      "group": "billing-08",
+      "category": "billing",
+      "text": "A promotional discount is missing from the subscription charge."
+    },
+    {
+      "group": "billing-09",
+      "category": "billing",
+      "text": "The invoice currency is different from the currency of my card."
+    },
+    {
+      "group": "billing-10",
+      "category": "billing",
+      "text": "I want to understand prorated billing after upgrading my plan."
+    },
+    {
+      "group": "billing-11",
+      "category": "billing",
+      "text": "The checkout payment page rejects our company tax number."
+    },
+    {
+      "group": "billing-12",
+      "category": "billing",
+      "text": "Please explain the late payment fee on this invoice."
+    },
+    {
+      "group": "billing-13",
+      "category": "billing",
+      "text": "Can our billing cycle change from monthly to annual payments?"
+    },
+    {
+      "group": "billing-14",
+      "category": "billing",
+      "text": "The bank charged a foreign transaction fee for this payment."
+    },
+    {
+      "group": "billing-15",
+      "category": "billing",
+      "text": "Our finance team needs a purchase order reference on invoices."
+    },
+    {
+      "group": "account-00",
+      "category": "account",
+      "text": "I forgot my password and cannot sign in to my account."
+    },
+    {
+      "group": "account-01",
+      "category": "account",
+      "text": "The reset password email never arrived in my inbox."
+    },
+    {
+      "group": "account-02",
+      "category": "account",
+      "text": "My account is locked after several failed login attempts."
+    },
+    {
+      "group": "account-03",
+      "category": "account",
+      "text": "I lost the authenticator device used for two factor login."
+    },
+    {
+      "group": "account-04",
+      "category": "account",
+      "text": "How can I change the email address on my profile?"
+    },
+    {
+      "group": "account-05",
+      "category": "account",
+      "text": "A suspicious login appeared in my account security history."
+    },
+    {
+      "group": "account-06",
+      "category": "account",
+      "text": "Please help me delete my account and remove my profile."
+    },
+    {
+      "group": "account-07",
+      "category": "account",
+      "text": "The invitation to join our team account has expired."
+    },
+    {
+      "group": "account-08",
+      "category": "account",
+      "text": "I need to transfer ownership of the workspace account."
+    },
+    {
+      "group": "account-09",
+      "category": "account",
+      "text": "My new teammate cannot accept the account invitation."
+    },
+    {
+      "group": "account-10",
+      "category": "account",
+      "text": "I want to update my display name in the user profile."
+    },
+    {
+      "group": "account-11",
+      "category": "account",
+      "text": "The sign in verification code keeps being rejected."
+    },
+    {
+      "group": "account-12",
+      "category": "account",
+      "text": "Can I sign out every active session on my account?"
+    },
+    {
+      "group": "account-13",
+      "category": "account",
+      "text": "Our single sign on login redirects to an unknown workspace."
+    },
+    {
+      "group": "account-14",
+      "category": "account",
+      "text": "The account recovery link says it has already been used."
+    },
+    {
+      "group": "account-15",
+      "category": "account",
+      "text": "I no longer have access to the email used to register my account."
+    },
+    {
+      "group": "technical-00",
+      "category": "technical",
+      "text": "The application crashes when I upload a large document."
+    },
+    {
+      "group": "technical-01",
+      "category": "technical",
+      "text": "An API request returns a server error instead of data."
+    },
+    {
+      "group": "technical-02",
+      "category": "technical",
+      "text": "The dashboard takes several minutes to load in my browser."
+    },
+    {
+      "group": "technical-03",
+      "category": "technical",
+      "text": "Exporting a report produces an empty CSV file."
+    },
+    {
+      "group": "technical-04",
+      "category": "technical",
+      "text": "The integration webhook stopped delivering event payloads."
+    },
+    {
+      "group": "technical-05",
+      "category": "technical",
+      "text": "Search returns no results even though matching records exist."
+    },
+    {
+      "group": "technical-06",
+      "category": "technical",
+      "text": "The mobile application freezes when opening attachments."
+    },
+    {
+      "group": "technical-07",
+      "category": "technical",
+      "text": "Our API integration receives a timeout during synchronization."
+    },
+    {
+      "group": "technical-08",
+      "category": "technical",
+      "text": "The file upload progress bar is stuck at ninety percent."
+    },
+    {
+      "group": "technical-09",
+      "category": "technical",
+      "text": "A browser error prevents saving changes to the dashboard."
+    },
+    {
+      "group": "technical-10",
+      "category": "technical",
+      "text": "The notification service delivers the same event repeatedly."
+    },
+    {
+      "group": "technical-11",
+      "category": "technical",
+      "text": "The report chart displays incorrect totals after refreshing."
+    },
+    {
+      "group": "technical-12",
+      "category": "technical",
+      "text": "The application page is blank after the latest browser update."
+    },
+    {
+      "group": "technical-13",
+      "category": "technical",
+      "text": "An API endpoint returns invalid JSON for pagination."
+    },
+    {
+      "group": "technical-14",
+      "category": "technical",
+      "text": "Images attached to support messages fail to render."
+    },
+    {
+      "group": "technical-15",
+      "category": "technical",
+      "text": "The database connector cannot establish a network connection."
+    },
+    {
+      "group": "general-00",
+      "category": "general",
+      "text": "Where can I find a guide to getting started with the product?"
+    },
+    {
+      "group": "general-01",
+      "category": "general",
+      "text": "Do you offer training sessions for new teams?"
+    },
+    {
+      "group": "general-02",
+      "category": "general",
+      "text": "What are your customer support opening hours?"
+    },
+    {
+      "group": "general-03",
+      "category": "general",
+      "text": "Can I schedule a product demonstration for our team?"
+    },
+    {
+      "group": "general-04",
+      "category": "general",
+      "text": "Where is the public roadmap for upcoming product features?"
+    },
+    {
+      "group": "general-05",
+      "category": "general",
+      "text": "I would like to suggest a new dark theme feature."
+    },
+    {
+      "group": "general-06",
+      "category": "general",
+      "text": "Is the product available in additional languages?"
+    },
+    {
+      "group": "general-07",
+      "category": "general",
+      "text": "How can our organization contact the partnerships team?"
+    },
+    {
+      "group": "general-08",
+      "category": "general",
+      "text": "Where can I read your accessibility documentation?"
+    },
+    {
+      "group": "general-09",
+      "category": "general",
+      "text": "Do you have a community forum for product discussions?"
+    },
+    {
+      "group": "general-10",
+      "category": "general",
+      "text": "Can you share the product release notes newsletter?"
+    },
+    {
+      "group": "general-11",
+      "category": "general",
+      "text": "What is included in the introductory onboarding program?"
+    },
+    {
+      "group": "general-12",
+      "category": "general",
+      "text": "Is there a public service status page we can follow?"
+    },
+    {
+      "group": "general-13",
+      "category": "general",
+      "text": "Where can I find a comparison of available product plans?"
+    },
+    {
+      "group": "general-14",
+      "category": "general",
+      "text": "I want to provide feedback about the help center design."
+    },
+    {
+      "group": "general-15",
+      "category": "general",
+      "text": "Does your company offer educational product workshops?"
+    }
+  ]
+}

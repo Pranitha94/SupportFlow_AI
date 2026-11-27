@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+frontend/node_modules/
+frontend/dist/
+artifacts/*.joblib
+artifacts/logs/
+artifacts/test-tmp/
+artifacts/*.lock
+artifacts/*.tmp
+artifacts/pre-compose-evidence.json
+BUILD_BRIEF.md
