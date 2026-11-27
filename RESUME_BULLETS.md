@@ -41,7 +41,7 @@ The rounded macro F1 above corresponds to `0.9365079365079365` in `artifacts/mod
 
 ## Current audit evidence
 
-The local audited executable commit `6eb8ca7` passed **38 PostgreSQL tests**, **34 SQLite tests with four PostgreSQL-only skips**, and **five real-browser journeys**. The clean checkout fetched this locally reviewed commit after cloning the published baseline; GitHub synchronization of the audit revision is blocked by a hanging credential helper. Earlier remote CI success for `a8283e1` is historical, not a green run of this audit. Use [actual audit results](docs/ACTUAL_RESULTS.md) for the exact boundary.
+The local audited executable commit `6eb8ca7` passed **38 PostgreSQL tests**, **34 SQLite tests with four PostgreSQL-only skips**, and **five real-browser journeys**. The clean checkout fetched this locally reviewed commit after cloning the published baseline; GitHub synchronization was initially blocked by a hanging credential helper, then succeeded to main at `2c0c519`; the new CI result is pending. Earlier remote CI success for `a8283e1` is historical, not a green run of this audit. Use [actual audit results](docs/ACTUAL_RESULTS.md) for the exact boundary.
 
 ## Evidence and wording guardrails
 

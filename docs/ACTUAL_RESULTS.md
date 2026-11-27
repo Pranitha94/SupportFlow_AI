@@ -42,7 +42,7 @@ docker compose up --build -d --wait --wait-timeout 180
 docker compose exec -T backend python -m backend.seed
 ```
 
-The audited changes must first be synchronized to GitHub before a fresh GitHub-only clone can be claimed to reproduce **this corrected revision**. The existing remote baseline remains separately identifiable; do not confuse a passing local candidate with a published one.
+**Publication follow-up:** the audited changes were subsequently pushed to GitHub main at `2c0c5199957aec39e73eed9af16e74e421ba9e1d`, and the remote ref was read back and matched. The earlier reproduction test still used the disclosed local fetch; publication does not retroactively change that provenance. See `../artifacts/audit/publication.json` for this later checkpoint.
 
 ## ML values actually recomputed
 
@@ -62,7 +62,7 @@ These are computed results on **small hand-authored synthetic data**, not custom
 - Advisory scans report database knowledge at query time. They do not establish actual exploitation, audit all OS/container packages, or prove zero unknown vulnerabilities.
 - Live Ollama, cloud/production deployment, load/stress/soak testing, full penetration testing, all accessibility requirements and a cross-browser/real-device matrix were **not executed**.
 - The two-minute script has eight contiguous segments totaling 120 seconds. It was structurally checked, **not live-rehearsed or timed as a performance claim**.
-- **Current audit GitHub push/CI is not verified:** credential-helper/push probes hung and were bounded/stopped. Prior successful run `45930070457` belongs to old commit `a8283e1`, not to `6eb8ca7`. No remote-green claim is made for this audit revision.
+- **Historical publication blocker, now resolved:** earlier credential-helper/push probes hung and were bounded/stopped. A later PTY-backed authenticated push succeeded and was verified on GitHub. Run `46010092038` was in progress when checked; its success is not yet claimed. Prior successful run `45930070457` belongs to old commit `a8283e1`, not to `6eb8ca7`. No remote-green claim is made for this audit revision.
 
 ## Baseline and corrective evidence
 

@@ -2,7 +2,7 @@
 
 **Audit scope:** the complete portfolio application, including API/authentication, ticket workflows, database/migrations, ML and draft providers, frontend, tests, deployment and documentation. Baseline: `d28e7d8b8cd66086e134dbc5c8c10432191a70c4`. All exercised records are fictional. This report is **not a production-readiness certification or full penetration test**.
 
-**Acceptance checkpoint:** local source review and integrated acceptance passed for executable commit `6eb8ca7`: 38 PostgreSQL tests, 34 SQLite tests with four PostgreSQL-only skips, production builds, fresh-database migration/seed and five real-browser journeys. GitHub synchronization/current remote CI remains unverified because the configured credential helper hangs; see the exact reproduction boundary below.
+**Acceptance checkpoint:** local source review and integrated acceptance passed for executable commit `6eb8ca7`: 38 PostgreSQL tests, 34 SQLite tests with four PostgreSQL-only skips, production builds, fresh-database migration/seed and five real-browser journeys. Publication subsequently succeeded to GitHub main at `2c0c519`, verified by remote-ref readback. Acceptance run `46010092038` is in progress; current remote CI success is not yet claimed. The earlier clone-test provenance remains unchanged.
 
 ## 1. Executive assessment
 
