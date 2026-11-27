@@ -54,7 +54,9 @@ jobs:
           npm --prefix frontend run typecheck
           npm --prefix frontend run build
       - name: Real browser acceptance against Compose
-        run: python e2e/journey.py
+        run: |
+          python e2e/journey.py
+          python e2e/audit_regressions.py
       - name: Capture service state
         if: always()
         run: |
